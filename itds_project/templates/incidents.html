@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ITDS Incidents</title>
+    <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body data-page="incidents">
+    <div class="workspace-shell">
+        <aside class="sidebar">
+            <div>
+                <div class="sidebar-brand">
+                    <div class="brand-mark">ITDS</div>
+                    <div>
+                        <h1 class="brand-title">ITDS</h1>
+                    </div>
+                </div>
+                <div class="sidebar-user">
+                    <div class="sidebar-user-label" data-role></div>
+                    <div class="sidebar-user-name" data-username></div>
+                </div>
+                <nav class="sidebar-nav">
+                    <a id="nav-dashboard-link" class="nav-link" href="/admin">Dashboard</a>
+                    <a id="nav-logs-link" class="nav-link" href="/admin#logs-section">Logs</a>
+                    <a id="nav-alerts-link" class="nav-link" href="/alerts">Alerts</a>
+                    <a id="nav-incidents-link" class="nav-link" href="/incidents">Incidents</a>
+                    <a id="nav-users-link" class="nav-link" href="/admin#users-section">Users</a>
+                    <a id="nav-agent-link" class="nav-link" href="/admin#agent-setup-section">Agent Setup</a>
+                </nav>
+            </div>
+            <button id="logout-button" class="sidebar-logout" type="button">Logout</button>
+        </aside>
+
+        <main class="content-shell">
+            <header class="content-header">
+                <h1 class="page-title">Incidents</h1>
+            </header>
+
+            <section class="table-card">
+                <div id="incidents-page-table"></div>
+            </section>
+        </main>
+    </div>
+    <script src="/static/charts.js"></script>
+    <script src="/static/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "mode": "windows",
+  "backend_url": "http://127.0.0.1:8050",
+  "api_key": "replace-with-your-agent-key",
+  "poll_seconds": 5,
+  "state_path": "agent_state.json",
+  "lookback_hours": 2,
+  "start_at_current_record": true,
+  "monitored_paths": [
+    "C:\\Users\\MANISARMA\\Documents",
+    "C:\\Finance",
+    "C:\\HR"
+  ]
+}

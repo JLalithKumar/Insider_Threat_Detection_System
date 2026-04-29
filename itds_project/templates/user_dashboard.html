@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Security Activity</title>
+    <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body data-page="user">
+    <div class="workspace-shell">
+        <aside class="sidebar">
+            <div>
+                <div class="sidebar-brand">
+                    <div class="brand-mark">ITDS</div>
+                    <div>
+                        <h1 class="brand-title">ITDS</h1>
+                    </div>
+                </div>
+                <div class="sidebar-user">
+                    <div class="sidebar-user-label" data-role></div>
+                    <div class="sidebar-user-name" data-username></div>
+                </div>
+                <nav class="sidebar-nav">
+                    <a id="nav-dashboard-link" class="nav-link" href="/user">Dashboard</a>
+                    <a id="nav-logs-link" class="nav-link" href="/user#activity-logs-section">Logs</a>
+                    <a id="nav-alerts-link" class="nav-link" href="/alerts">Alerts</a>
+                    <a id="nav-incidents-link" class="nav-link" href="/incidents">Incidents</a>
+                    <a id="nav-users-link" class="nav-link" href="/user">Users</a>
+                    <a id="nav-agent-link" class="nav-link" href="/user">Agent Setup</a>
+                </nav>
+            </div>
+            <button id="logout-button" class="sidebar-logout" type="button">Logout</button>
+        </aside>
+
+        <main class="content-shell">
+            <header class="content-header">
+                <h1 class="page-title">My Security Activity</h1>
+            </header>
+
+            <div id="user-overview">
+                <section class="metric-grid metric-grid-two">
+                    <article class="metric-card">
+                        <div class="metric-label">Risk Score</div>
+                        <div id="employee-risk-score" class="metric-value">0</div>
+                    </article>
+                    <article class="metric-card">
+                        <div class="metric-label">Risk Status</div>
+                        <div id="employee-risk-level" class="metric-value">Low</div>
+                    </article>
+                </section>
+
+                <section class="content-grid content-grid-two">
+                    <article class="table-card">
+                        <h2 class="section-title">Activity Summary</h2>
+                        <div id="employee-feature-list" class="definition-list"></div>
+                    </article>
+                    <article class="table-card">
+                        <h2 class="section-title">Recent Alerts</h2>
+                        <div id="employee-alerts-table"></div>
+                    </article>
+                </section>
+            </div>
+
+            <section id="user-logs-view" class="content-grid content-grid-two hidden">
+                <article class="table-card module-panel">
+                    <h2 class="section-title">Activity Timeline</h2>
+                    <div id="employee-timeline-table"></div>
+                </article>
+                <article id="activity-logs-section" class="table-card module-panel">
+                    <h2 class="section-title">Recent Activity Logs</h2>
+                    <div id="employee-logs-table"></div>
+                </article>
+            </section>
+        </main>
+    </div>
+    <script src="/static/charts.js"></script>
+    <script src="/static/script.js"></script>
+</body>
+</html>

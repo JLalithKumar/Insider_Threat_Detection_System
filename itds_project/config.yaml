@@ -1,0 +1,70 @@
+app:
+  title: "Enhanced Insider Threat Detection System Using User Behavior Analysis and Unsupervised Machine Learning"
+  host: "127.0.0.1"
+  port: 8050
+  secret_key: "change-this-for-production"
+
+database:
+  path: "database/itds.db"
+
+auth:
+  session_timeout_minutes: 480
+  bootstrap_admin_department: "Security Operations"
+  minimum_password_length: 8
+
+working_hours:
+  start_hour: 8
+  end_hour: 18
+
+risk:
+  low_max: 30
+  medium_max: 60
+  high_max: 80
+  critical_max: 100
+  min_alert_score: 45
+  large_download_mb: 50
+
+rules:
+  sensitive_file_keywords:
+    - "salary"
+    - "payroll"
+    - "finance"
+    - "hr"
+    - "customer"
+    - "secret"
+    - "confidential"
+    - "contract"
+    - "backup"
+    - "admin"
+    - "source"
+    - "db"
+  role_based_access:
+    admin:
+      can_view_all: true
+      can_manage_incidents: true
+    employee:
+      can_view_all: false
+      can_manage_incidents: false
+
+ml:
+  contamination: 0.12
+  n_estimators: 200
+  random_state: 42
+  retrain_on_ingest: true
+  min_training_rows: 3
+  feature_columns:
+    - login_frequency
+    - failed_login_count
+    - denied_access_count
+    - ip_diversity
+    - device_diversity
+    - unusual_login_time
+    - file_access_count
+    - download_volume
+    - location_change
+    - sensitive_file_access_count
+    - total_events
+
+agent:
+  api_key: "change-this-agent-key-before-production"
+  poll_seconds: 5

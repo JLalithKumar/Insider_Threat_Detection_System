@@ -1,0 +1,10 @@
+user_id,username,role,timestamp,event_type,source_ip,device_id,location,status,file_accessed,download_size,action
+U-1002,john,employee,2026-04-29T22:14:00,authentication,185.21.33.8,LAP-22,Europe,failure,,0,failed_login
+U-1002,john,employee,2026-04-29T22:16:00,authentication,185.21.33.8,LAP-22,Europe,failure,,0,failed_login
+U-1002,john,employee,2026-04-29T22:18:00,authentication,185.21.33.8,LAP-22,Europe,success,,0,login
+U-1002,john,employee,2026-04-29T22:22:00,application_access,185.21.33.8,LAP-22,Europe,success,/finance/payroll/salary-master.xlsx,0,access
+U-1002,john,employee,2026-04-29T22:26:00,application_access,185.21.33.8,LAP-22,Europe,denied,/finance/secret/board-plan.pdf,0,denied
+U-1002,john,employee,2026-04-29T22:32:00,application_access,185.21.33.8,LAP-22,Europe,success,/finance/payroll/salary-master.xlsx,157286400,download
+U-1002,john,employee,2026-04-29T22:36:00,application_access,185.21.33.8,LAP-22,Europe,success,/finance/backup/payroll-archive.zip,94371840,download
+U-1004,maria,employee,2026-04-29T21:30:00,authentication,203.116.18.9,HR-12,Singapore,success,,0,login
+U-1004,maria,employee,2026-04-29T21:42:00,application_access,203.116.18.9,HR-12,Singapore,success,/hr/confidential/termination-list.docx,0,access
